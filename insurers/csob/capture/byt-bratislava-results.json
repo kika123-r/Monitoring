@@ -2,19 +2,19 @@
   {
     "balik": "Klasik",
     "spoluucast": "0 €",
-    "cena": "138,19",
+    "cena": "138,00",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
       "Rozbitie skla",
       "Základné asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   },
   {
     "balik": "Štandard",
     "spoluucast": "0 €",
-    "cena": "154,98",
+    "cena": "154,78",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
@@ -23,12 +23,12 @@
       "Skrat elektromotorov",
       "Základné asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   },
   {
     "balik": "Extra",
     "spoluucast": "0 €",
-    "cena": "189,99",
+    "cena": "189,74",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
@@ -39,24 +39,24 @@
       "Extra krytie poistných rizík",
       "Rozšírené asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   },
   {
     "balik": "Klasik",
     "spoluucast": "50 €",
-    "cena": "124,37",
+    "cena": "124,20",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
       "Rozbitie skla",
       "Základné asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   },
   {
     "balik": "Štandard",
     "spoluucast": "50 €",
-    "cena": "139,49",
+    "cena": "139,30",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
@@ -65,12 +65,12 @@
       "Skrat elektromotorov",
       "Základné asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   },
   {
     "balik": "Extra",
     "spoluucast": "50 €",
-    "cena": "170,99",
+    "cena": "170,77",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
@@ -81,24 +81,24 @@
       "Extra krytie poistných rizík",
       "Rozšírené asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   },
   {
     "balik": "Klasik",
     "spoluucast": "100 €",
-    "cena": "117,47",
+    "cena": "117,31",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
       "Rozbitie skla",
       "Základné asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   },
   {
     "balik": "Štandard",
     "spoluucast": "100 €",
-    "cena": "131,73",
+    "cena": "131,55",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
@@ -107,12 +107,12 @@
       "Skrat elektromotorov",
       "Základné asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   },
   {
     "balik": "Extra",
     "spoluucast": "100 €",
-    "cena": "161,49",
+    "cena": "161,28",
     "coverage": [
       "Živelná udalosť",
       "Odcudzenie",
@@ -123,6 +123,6 @@
       "Extra krytie poistných rizík",
       "Rozšírené asistenčné služby – peňažné plnenie"
     ],
-    "odporucana_suma_nehnutelnost": "199892"
+    "odporucana_suma_nehnutelnost": "199504"
   }
 ]
